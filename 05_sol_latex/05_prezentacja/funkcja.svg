@@ -1,0 +1,981 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:ns0="http://www.iki.fi/pav/software/textext/"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   width="400"
+   height="400"
+   id="svg2"
+   inkscape:version="0.48.0 r9654"
+   sodipodi:docname="Y=x^2.svg">
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="640"
+     inkscape:window-height="480"
+     id="namedview137"
+     showgrid="false"
+     inkscape:zoom="0.6525"
+     inkscape:cx="200"
+     inkscape:cy="200"
+     inkscape:window-x="307"
+     inkscape:window-y="32"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg2" />
+  <metadata
+     id="metadata300">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs298" />
+  <line
+     id="line8"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="8"
+     y1="332"
+     x1="8" />
+  <line
+     id="line10"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="29"
+     y1="332"
+     x1="29" />
+  <line
+     id="line12"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="50"
+     y1="332"
+     x1="50" />
+  <line
+     id="line14"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="71"
+     y1="332"
+     x1="71" />
+  <line
+     id="line16"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="92"
+     y1="332"
+     x1="92" />
+  <line
+     id="line18"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="113"
+     y1="332"
+     x1="113" />
+  <line
+     id="line20"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="134"
+     y1="332"
+     x1="134" />
+  <line
+     id="line22"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="155"
+     y1="332"
+     x1="155" />
+  <line
+     id="line24"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="176"
+     y1="332"
+     x1="176" />
+  <line
+     id="line26"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="198"
+     y1="332"
+     x1="198" />
+  <line
+     id="line28"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="219"
+     y1="332"
+     x1="219" />
+  <line
+     id="line30"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="240"
+     y1="332"
+     x1="240" />
+  <line
+     id="line32"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="261"
+     y1="332"
+     x1="261" />
+  <line
+     id="line34"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="282"
+     y1="332"
+     x1="282" />
+  <line
+     id="line36"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="303"
+     y1="332"
+     x1="303" />
+  <line
+     id="line38"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="324"
+     y1="332"
+     x1="324" />
+  <line
+     id="line40"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="345"
+     y1="332"
+     x1="345" />
+  <line
+     id="line42"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="366"
+     y1="332"
+     x1="366" />
+  <line
+     id="line44"
+     style="stroke:#000000;stroke-width:1"
+     y2="336"
+     x2="387"
+     y1="332"
+     x1="387" />
+  <line
+     id="line50"
+     style="stroke:#000000;stroke-width:1"
+     y2="397"
+     x2="200"
+     y1="397"
+     x1="196" />
+  <line
+     id="line52"
+     style="stroke:#000000;stroke-width:1"
+     y2="376"
+     x2="200"
+     y1="376"
+     x1="196" />
+  <line
+     id="line54"
+     style="stroke:#000000;stroke-width:1"
+     y2="355"
+     x2="200"
+     y1="355"
+     x1="196" />
+  <line
+     id="line56"
+     style="stroke:#000000;stroke-width:1"
+     y2="334"
+     x2="200"
+     y1="334"
+     x1="196" />
+  <line
+     id="line58"
+     style="stroke:#000000;stroke-width:1"
+     y2="312"
+     x2="200"
+     y1="312"
+     x1="196" />
+  <line
+     id="line60"
+     style="stroke:#000000;stroke-width:1"
+     y2="291"
+     x2="200"
+     y1="291"
+     x1="196" />
+  <line
+     id="line62"
+     style="stroke:#000000;stroke-width:1"
+     y2="270"
+     x2="200"
+     y1="270"
+     x1="196" />
+  <line
+     id="line64"
+     style="stroke:#000000;stroke-width:1"
+     y2="249"
+     x2="200"
+     y1="249"
+     x1="196" />
+  <line
+     id="line66"
+     style="stroke:#000000;stroke-width:1"
+     y2="228"
+     x2="200"
+     y1="228"
+     x1="196" />
+  <line
+     id="line68"
+     style="stroke:#000000;stroke-width:1"
+     y2="207"
+     x2="200"
+     y1="207"
+     x1="196" />
+  <line
+     id="line70"
+     style="stroke:#000000;stroke-width:1"
+     y2="186"
+     x2="200"
+     y1="186"
+     x1="196" />
+  <line
+     id="line72"
+     style="stroke:#000000;stroke-width:1"
+     y2="165"
+     x2="200"
+     y1="165"
+     x1="196" />
+  <line
+     id="line74"
+     style="stroke:#000000;stroke-width:1"
+     y2="144"
+     x2="200"
+     y1="144"
+     x1="196" />
+  <line
+     id="line76"
+     style="stroke:#000000;stroke-width:1"
+     y2="123"
+     x2="200"
+     y1="123"
+     x1="196" />
+  <line
+     id="line78"
+     style="stroke:#000000;stroke-width:1"
+     y2="102"
+     x2="200"
+     y1="102"
+     x1="196" />
+  <line
+     id="line80"
+     style="stroke:#000000;stroke-width:1"
+     y2="81"
+     x2="200"
+     y1="81"
+     x1="196" />
+  <line
+     id="line82"
+     style="stroke:#000000;stroke-width:1"
+     y2="60"
+     x2="200"
+     y1="60"
+     x1="196" />
+  <line
+     id="line84"
+     style="stroke:#000000;stroke-width:1"
+     y2="39"
+     x2="200"
+     y1="39"
+     x1="196" />
+  <line
+     id="line86"
+     style="stroke:#000000;stroke-width:1"
+     y2="18"
+     x2="200"
+     y1="18"
+     x1="196" />
+  <line
+     id="line88"
+     style="stroke:#000000;stroke-width:1"
+     y2="400"
+     x2="198"
+     y1="0"
+     x1="198" />
+  <line
+     id="line90"
+     style="stroke:#000000;stroke-width:1"
+     y2="334"
+     x2="400"
+     y1="334"
+     x1="0" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text100"
+     y="351.12341"
+     x="20.537582">-4</text>
+  <line
+     id="line102"
+     style="stroke:#000000;stroke-width:1"
+     y2="338"
+     x2="29"
+     y1="330"
+     x1="29" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text104"
+     y="351.12341"
+     x="64.975883">-3</text>
+  <line
+     id="line106"
+     style="stroke:#000000;stroke-width:1"
+     y2="338"
+     x2="71"
+     y1="330"
+     x1="71" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text108"
+     y="351.39432"
+     x="105.35035">-2</text>
+  <line
+     id="line110"
+     style="stroke:#000000;stroke-width:1"
+     y2="338"
+     x2="113"
+     y1="330"
+     x1="113" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text112"
+     y="350.85248"
+     x="148.16312">-1</text>
+  <line
+     id="line114"
+     style="stroke:#000000;stroke-width:1"
+     y2="338"
+     x2="155"
+     y1="330"
+     x1="155" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text116"
+     y="356"
+     x="202" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text118"
+     y="351.66525"
+     x="235.33049">1</text>
+  <line
+     id="line120"
+     style="stroke:#000000;stroke-width:1"
+     y2="338"
+     x2="240"
+     y1="330"
+     x1="240" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text122"
+     y="351.39432"
+     x="278.41418">2</text>
+  <line
+     id="line124"
+     style="stroke:#000000;stroke-width:1"
+     y2="338"
+     x2="282"
+     y1="330"
+     x1="282" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text126"
+     y="351.39432"
+     x="320.41418">3</text>
+  <line
+     id="line128"
+     style="stroke:#000000;stroke-width:1"
+     y2="338"
+     x2="324"
+     y1="330"
+     x1="324" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text130"
+     y="351.66525"
+     x="361.60141">4</text>
+  <line
+     id="line132"
+     style="stroke:#000000;stroke-width:1"
+     y2="338"
+     x2="366"
+     y1="330"
+     x1="366" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text142"
+     y="383.64111"
+     x="202.08369">-1</text>
+  <line
+     id="line144"
+     style="stroke:#000000;stroke-width:1"
+     y2="376"
+     x2="202"
+     y1="376"
+     x1="194" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text146"
+     y="356"
+     x="201" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text148"
+     y="296.74466"
+     x="201.81276">1</text>
+  <line
+     id="line150"
+     style="stroke:#000000;stroke-width:1"
+     y2="291"
+     x2="202"
+     y1="291"
+     x1="194" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text152"
+     y="254.74467"
+     x="202.62553">2</text>
+  <line
+     id="line154"
+     style="stroke:#000000;stroke-width:1"
+     y2="249"
+     x2="202"
+     y1="249"
+     x1="194" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text156"
+     y="212.47375"
+     x="203.16737">3</text>
+  <line
+     id="line158"
+     style="stroke:#000000;stroke-width:1"
+     y2="207"
+     x2="202"
+     y1="207"
+     x1="194" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text160"
+     y="169.39006"
+     x="203.16737">4</text>
+  <line
+     id="line162"
+     style="stroke:#000000;stroke-width:1"
+     y2="165"
+     x2="202"
+     y1="165"
+     x1="194" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text164"
+     y="128.20282"
+     x="202.89645">5</text>
+  <line
+     id="line166"
+     style="stroke:#000000;stroke-width:1"
+     y2="123"
+     x2="202"
+     y1="123"
+     x1="194" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text168"
+     y="86.202827"
+     x="203.16737">6</text>
+  <line
+     id="line170"
+     style="stroke:#000000;stroke-width:1"
+     y2="81"
+     x2="202"
+     y1="81"
+     x1="194" />
+  <text
+     style="font-size:15px;font-weight:normal;fill:#000000"
+     id="text172"
+     y="45.015594"
+     x="202.89645">7</text>
+  <line
+     id="line174"
+     style="stroke:#000000;stroke-width:1"
+     y2="39"
+     x2="202"
+     y1="39"
+     x1="194" />
+  <line
+     id="line178"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="4.3686051"
+     x2="80.274506"
+     y1="-19.596943"
+     x1="76.070023" />
+  <line
+     id="line180"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="27.493258"
+     x2="84.478981"
+     y1="4.3686051"
+     x1="80.274506" />
+  <line
+     id="line182"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="49.777012"
+     x2="88.683464"
+     y1="27.493258"
+     x1="84.478981" />
+  <line
+     id="line184"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="71.219872"
+     x2="92.887947"
+     y1="49.777012"
+     x1="88.683464" />
+  <line
+     id="line186"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="91.821831"
+     x2="97.09243"
+     y1="71.219872"
+     x1="92.887947" />
+  <line
+     id="line188"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="111.5829"
+     x2="101.29691"
+     y1="91.821831"
+     x1="97.09243" />
+  <line
+     id="line190"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="130.50307"
+     x2="105.5014"
+     y1="111.5829"
+     x1="101.29691" />
+  <line
+     id="line192"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="148.58234"
+     x2="109.70588"
+     y1="130.50307"
+     x1="105.5014" />
+  <line
+     id="line194"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="165.82072"
+     x2="113.91036"
+     y1="148.58234"
+     x1="109.70588" />
+  <line
+     id="line196"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="182.2182"
+     x2="118.11484"
+     y1="165.82072"
+     x1="113.91036" />
+  <line
+     id="line198"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="197.77478"
+     x2="122.31932"
+     y1="182.2182"
+     x1="118.11484" />
+  <line
+     id="line200"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="212.49046"
+     x2="126.5238"
+     y1="197.77478"
+     x1="122.31932" />
+  <line
+     id="line202"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="226.36526"
+     x2="130.72829"
+     y1="212.49046"
+     x1="126.5238" />
+  <line
+     id="line204"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="239.39915"
+     x2="134.93277"
+     y1="226.36526"
+     x1="130.72829" />
+  <line
+     id="line206"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="251.59215"
+     x2="139.13725"
+     y1="239.39915"
+     x1="134.93277" />
+  <line
+     id="line208"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="262.94424"
+     x2="143.34174"
+     y1="251.59215"
+     x1="139.13725" />
+  <line
+     id="line210"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="273.45544"
+     x2="147.54622"
+     y1="262.94424"
+     x1="143.34174" />
+  <line
+     id="line212"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="283.12576"
+     x2="151.7507"
+     y1="273.45544"
+     x1="147.54622" />
+  <line
+     id="line214"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="291.95517"
+     x2="155.95518"
+     y1="283.12576"
+     x1="151.7507" />
+  <line
+     id="line216"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="299.9437"
+     x2="160.15967"
+     y1="291.95517"
+     x1="155.95518" />
+  <line
+     id="line218"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="307.09131"
+     x2="164.36415"
+     y1="299.9437"
+     x1="160.15967" />
+  <line
+     id="line220"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="313.39804"
+     x2="168.56862"
+     y1="307.09131"
+     x1="164.36415" />
+  <line
+     id="line222"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="318.86386"
+     x2="172.7731"
+     y1="313.39804"
+     x1="168.56862" />
+  <line
+     id="line224"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="323.4888"
+     x2="176.97758"
+     y1="318.86386"
+     x1="172.7731" />
+  <line
+     id="line226"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="327.27283"
+     x2="181.18207"
+     y1="323.4888"
+     x1="176.97758" />
+  <line
+     id="line228"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="330.21597"
+     x2="185.38655"
+     y1="327.27283"
+     x1="181.18207" />
+  <line
+     id="line230"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="332.31821"
+     x2="189.59103"
+     y1="330.21597"
+     x1="185.38655" />
+  <line
+     id="line232"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="333.57956"
+     x2="193.79552"
+     y1="332.31821"
+     x1="189.59103" />
+  <line
+     id="line234"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="334"
+     x2="198"
+     y1="333.57956"
+     x1="193.79552" />
+  <line
+     id="line236"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="333.57956"
+     x2="202.20448"
+     y1="334"
+     x1="198" />
+  <line
+     id="line238"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="332.31821"
+     x2="206.40897"
+     y1="333.57956"
+     x1="202.20448" />
+  <line
+     id="line240"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="330.21597"
+     x2="210.61345"
+     y1="332.31821"
+     x1="206.40897" />
+  <line
+     id="line242"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="327.27283"
+     x2="214.81793"
+     y1="330.21597"
+     x1="210.61345" />
+  <line
+     id="line244"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="323.4888"
+     x2="219.02242"
+     y1="327.27283"
+     x1="214.81793" />
+  <line
+     id="line246"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="318.86386"
+     x2="223.2269"
+     y1="323.4888"
+     x1="219.02242" />
+  <line
+     id="line248"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="313.39804"
+     x2="227.43138"
+     y1="318.86386"
+     x1="223.2269" />
+  <line
+     id="line250"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="307.09131"
+     x2="231.63585"
+     y1="313.39804"
+     x1="227.43138" />
+  <line
+     id="line252"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="299.9437"
+     x2="235.84033"
+     y1="307.09131"
+     x1="231.63585" />
+  <line
+     id="line254"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="291.95517"
+     x2="240.04482"
+     y1="299.9437"
+     x1="235.84033" />
+  <line
+     id="line256"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="283.12576"
+     x2="244.2493"
+     y1="291.95517"
+     x1="240.04482" />
+  <line
+     id="line258"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="273.45544"
+     x2="248.45378"
+     y1="283.12576"
+     x1="244.2493" />
+  <line
+     id="line260"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="262.94424"
+     x2="252.65826"
+     y1="273.45544"
+     x1="248.45378" />
+  <line
+     id="line262"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="251.59215"
+     x2="256.86276"
+     y1="262.94424"
+     x1="252.65826" />
+  <line
+     id="line264"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="239.39915"
+     x2="261.06723"
+     y1="251.59215"
+     x1="256.86276" />
+  <line
+     id="line266"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="226.36526"
+     x2="265.2717"
+     y1="239.39915"
+     x1="261.06723" />
+  <line
+     id="line268"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="212.49046"
+     x2="269.4762"
+     y1="226.36526"
+     x1="265.2717" />
+  <line
+     id="line270"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="197.77478"
+     x2="273.68066"
+     y1="212.49046"
+     x1="269.4762" />
+  <line
+     id="line272"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="182.2182"
+     x2="277.88516"
+     y1="197.77478"
+     x1="273.68066" />
+  <line
+     id="line274"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="165.82072"
+     x2="282.08963"
+     y1="182.2182"
+     x1="277.88516" />
+  <line
+     id="line276"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="148.58234"
+     x2="286.29413"
+     y1="165.82072"
+     x1="282.08963" />
+  <line
+     id="line278"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="130.50307"
+     x2="290.4986"
+     y1="148.58234"
+     x1="286.29413" />
+  <line
+     id="line280"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="111.5829"
+     x2="294.70309"
+     y1="130.50307"
+     x1="290.4986" />
+  <line
+     id="line282"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="91.821831"
+     x2="298.90756"
+     y1="111.5829"
+     x1="294.70309" />
+  <line
+     id="line284"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="71.219872"
+     x2="303.11206"
+     y1="91.821831"
+     x1="298.90756" />
+  <line
+     id="line286"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="49.777012"
+     x2="307.31653"
+     y1="71.219872"
+     x1="303.11206" />
+  <line
+     id="line288"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="27.493258"
+     x2="311.52103"
+     y1="49.777012"
+     x1="307.31653" />
+  <line
+     id="line290"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="4.3686051"
+     x2="315.72549"
+     y1="27.493258"
+     x1="311.52103" />
+  <line
+     id="line292"
+     style="stroke:#0000b2;stroke-width:1"
+     y2="-19.596943"
+     x2="319.92999"
+     y1="4.3686051"
+     x1="315.72549" />
+  <g
+     ns0:preamble=""
+     ns0:text="$y=x^2$"
+     word-spacing="normal"
+     letter-spacing="normal"
+     font-size-adjust="none"
+     font-stretch="normal"
+     font-weight="normal"
+     font-variant="normal"
+     font-style="normal"
+     stroke-miterlimit="10.433"
+     xml:space="preserve"
+     transform="matrix(2,0,0,-2,-156.32184,1677.7778)"
+     id="content"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:normal;word-spacing:normal;text-anchor:start;fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10.43299961;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0">
+<path
+   id="path3251"
+   d="m 228.28,710.92 0,0 0,0.01 0,0.01 0,0 0.01,0.01 0,0.01 0,0.01 0.01,0.01 0,0.01 0,0.01 0,0.01 0,0.01 0,0.01 0.01,0 0,0.01 0,0.01 0,0 0,0.01 0,0 0,0.01 0,0.01 0,0.01 0.01,0.01 0,0.01 0,0.01 0,0.01 0,0 0,0.01 0,0.01 c 0,0.18 -0.14,0.26 -0.29,0.26 -0.1,0 -0.26,-0.06 -0.35,-0.2 -0.02,-0.05 -0.1,-0.36 -0.14,-0.54 -0.07,-0.26 -0.14,-0.53 -0.2,-0.8 l -0.45,-1.79 c -0.04,-0.15 -0.47,-0.85 -1.13,-0.85 -0.5,0 -0.61,0.44 -0.61,0.81 0,0.46 0.17,1.08 0.5,1.95 0.16,0.41 0.2,0.52 0.2,0.72 0,0.45 -0.31,0.81 -0.81,0.81 -0.95,0 -1.32,-1.44 -1.32,-1.53 0,-0.1 0.1,-0.1 0.12,-0.1 0.1,0 0.11,0.02 0.16,0.18 0.27,0.94 0.67,1.23 1.01,1.23 0.08,0 0.25,0 0.25,-0.31 0,-0.25 -0.1,-0.51 -0.17,-0.7 -0.4,-1.06 -0.58,-1.62 -0.58,-2.09 0,-0.89 0.63,-1.18 1.22,-1.18 0.38,0 0.72,0.16 1,0.44 -0.13,-0.51 -0.25,-1 -0.65,-1.53 -0.26,-0.34 -0.63,-0.63 -1.09,-0.63 -0.14,0 -0.59,0.03 -0.76,0.42 0.16,0 0.29,0 0.43,0.12 0.1,0.09 0.2,0.22 0.2,0.41 0,0.31 -0.27,0.35 -0.37,0.35 -0.23,0 -0.56,-0.16 -0.56,-0.65 0,-0.5 0.44,-0.86 1.06,-0.86 1.02,0 2.05,0.9 2.33,2.02 z"
+   inkscape:connector-curvature="0"
+   style="fill:#000000;stroke-width:0" />
+<path
+   id="path3253"
+   d="m 238.29,710.38 0.03,0 0.03,0 0.03,0 0.01,0 0.02,0 0.01,0 0.01,0.01 0.02,0 0.01,0 0.02,0 0.01,0.01 0.01,0 0.01,0 0.02,0.01 0.01,0 0.01,0.01 0.01,0.01 0.01,0.01 0.01,0 0.01,0.01 0.01,0.01 0,0.01 0,0 0.01,0.01 0,0.01 0,0 0.01,0.01 0,0.01 0,0 0,0.01 0,0.01 0,0 0.01,0.01 0,0.01 0,0.01 0,0.01 0,0.01 c 0,0.2 -0.19,0.2 -0.33,0.2 h -5.97 c -0.14,0 -0.33,0 -0.33,-0.2 0,-0.2 0.19,-0.2 0.34,-0.2 z"
+   inkscape:connector-curvature="0"
+   style="fill:#000000;stroke-width:0" />
+<path
+   id="path3255"
+   d="m 238.3,708.45 0.03,0 0.02,0 0.03,0 0.02,0 0.01,0 0.01,0 0.02,0.01 0.01,0 0.01,0 0.02,0 0.01,0.01 0.01,0 0.02,0 0.01,0.01 0.01,0 0.01,0.01 0.01,0.01 0.01,0.01 0.01,0 0.01,0.01 0,0.01 0.01,0 0,0.01 0,0 0.01,0.01 0,0.01 0,0 0.01,0.01 0,0.01 0,0 0,0.01 0,0.01 0,0 0.01,0.01 0,0.01 0,0.01 0,0.01 0,0.01 c 0,0.2 -0.19,0.2 -0.34,0.2 h -5.95 c -0.15,0 -0.34,0 -0.34,-0.2 0,-0.2 0.19,-0.2 0.33,-0.2 z"
+   inkscape:connector-curvature="0"
+   style="fill:#000000;stroke-width:0" />
+<path
+   id="path3257"
+   d="m 245.29,710.13 0,0.03 0.01,0.03 0.01,0.03 0.01,0.04 0.01,0.03 0.01,0.05 0.01,0.04 0.02,0.04 0.01,0.05 0.02,0.05 0.02,0.05 0.02,0.05 0.02,0.05 0.03,0.05 0.02,0.05 0.03,0.04 0.03,0.05 0.03,0.05 0.03,0.05 0.04,0.04 0.04,0.04 0.04,0.04 0.04,0.04 0.04,0.04 0.05,0.03 0.05,0.03 0.02,0.01 0.03,0.01 0.03,0.02 0.02,0.01 0.03,0 0.03,0.01 0.03,0.01 0.03,0 0.03,0.01 0.03,0 0.03,0 0.03,0 c 0.05,0 0.29,0 0.5,-0.12 -0.28,-0.05 -0.48,-0.3 -0.48,-0.54 0,-0.16 0.11,-0.35 0.38,-0.35 0.22,0 0.54,0.18 0.54,0.58 0,0.52 -0.59,0.65 -0.93,0.65 -0.57,0 -0.92,-0.52 -1.04,-0.75 -0.25,0.65 -0.79,0.75 -1.08,0.75 -1.04,0 -1.61,-1.28 -1.61,-1.53 0,-0.1 0.1,-0.1 0.13,-0.1 0.07,0 0.1,0.02 0.12,0.11 0.34,1.06 1,1.3 1.34,1.3 0.19,0 0.54,-0.08 0.54,-0.66 0,-0.31 -0.17,-0.98 -0.54,-2.37 -0.16,-0.62 -0.51,-1.04 -0.95,-1.04 -0.06,0 -0.29,0 -0.49,0.13 0.24,0.05 0.46,0.26 0.46,0.54 0,0.27 -0.22,0.35 -0.37,0.35 -0.3,0 -0.54,-0.26 -0.54,-0.58 0,-0.45 0.49,-0.65 0.93,-0.65 0.66,0 1.02,0.69 1.05,0.75 0.12,-0.37 0.48,-0.75 1.08,-0.75 1.02,0 1.59,1.28 1.59,1.53 0,0.1 -0.09,0.1 -0.12,0.1 -0.09,0 -0.11,-0.04 -0.13,-0.11 -0.33,-1.07 -1,-1.31 -1.32,-1.31 -0.39,0 -0.55,0.32 -0.55,0.66 0,0.22 0.06,0.44 0.17,0.88 z"
+   inkscape:connector-curvature="0"
+   style="fill:#000000;stroke-width:0" />
+<path
+   id="path3259"
+   d="m 251.17,712.01 h -0.24 c -0.02,-0.16 -0.09,-0.57 -0.18,-0.64 -0.06,-0.04 -0.59,-0.04 -0.69,-0.04 h -1.28 c 0.73,0.65 0.97,0.84 1.39,1.17 0.52,0.41 1,0.84 1,1.5 0,0.84 -0.74,1.36 -1.63,1.36 -0.86,0 -1.45,-0.61 -1.45,-1.25 0,-0.35 0.3,-0.39 0.37,-0.39 0.17,0 0.37,0.12 0.37,0.37 0,0.13 -0.05,0.37 -0.41,0.37 0.21,0.49 0.69,0.65 1.01,0.65 0.7,0 1.06,-0.55 1.06,-1.11 0,-0.6 -0.43,-1.08 -0.65,-1.33 l -1.68,-1.66 c -0.07,-0.06 -0.07,-0.08 -0.07,-0.27 h 2.87 z"
+   inkscape:connector-curvature="0"
+   style="fill:#000000;stroke-width:0" />
+</g></svg>

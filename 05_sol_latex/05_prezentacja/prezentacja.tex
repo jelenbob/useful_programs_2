@@ -1,0 +1,192 @@
+\documentclass{beamer}
+\usepackage{svg}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{mathtools}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+\title{Podstawowe pojęcia analizy matematycznej}
+\date{Listopad 2026}
+
+\begin{document}
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+\begin{frame} 
+    \frametitle{Spis treści} 
+    \tableofcontents 
+\end{frame}
+
+\section{Wprowadzenie}
+
+\begin{frame}
+    \frametitle{Wprowadzenie}
+
+    \begin{block}{Czym zajmuje się analiza matematyczna?}
+        Analiza matematyczna bada zachowanie funkcji, granice, pochodne oraz całki.
+    \end{block}
+
+    \textbf{Najważniejsze zagadnienia}
+    
+    \begin{itemize}
+        \item funkcje,
+        \item pochodne,
+        \item granice,
+        \item całki.
+    \end{itemize}
+
+    \begin{exampleblock}{Pole kwadratu o boku długości $a$:}
+        \begin{equation}
+            P_k = a^2.
+        \end{equation}
+    \end{exampleblock}
+\end{frame}
+
+\section{Funkcja}
+
+\begin{frame}
+    \frametitle{Funkcja}
+    
+    \begin{exampleblock}{Funkcja}
+        przyporządkowuje każdemu argumentowi dokładnie jedną wartość.
+    \end{exampleblock}
+    
+    \begin{exampleblock}{Przykłady funkcji:}
+        \begin{enumerate}
+            \item $y=x$,
+            \item $y=x^2$,
+            \item $y=\sin{x}$.
+        \end{enumerate}
+    \end{exampleblock}
+    
+    \begin{exampleblock}{Dla funkcji}
+        $y=x^2$ oraz $x=3$ otrzymujemy $y=9$.
+    \end{exampleblock}
+\end{frame}
+
+\section{Granica funkcji}
+
+\begin{frame}
+    \frametitle{Granica funkcji}
+
+    \begin{block}{Granica}
+        opisuje zachowanie funkcji w pobliżu danego punktu.
+    \end{block}
+
+    $$
+        \lim\limits_{x \to 2} \frac{x^2-4}{x-2} = 4
+    $$
+
+    \begin{alertblock}{Granica}
+        nie zawsze istnieje.
+    \end{alertblock}
+    
+\end{frame}
+
+\section{Pochodna}
+
+\begin{frame}
+    \frametitle{Pochodna i jej zastosowania}
+    
+    \begin{columns} 
+        \column{0.48\textwidth} 
+        \textbf{Pochodna:} 
+        \begin{itemize} 
+            \item szybkość zmian,
+            \item nachylenie wykresu.
+        \end{itemize} 
+
+        $$
+            \frac{d}{dx}(x^2)=2x
+        $$
+            
+        \column{0.48\textwidth} 
+        \textbf{Zastosowania:} 
+        \begin{itemize} 
+            \item obliczanie prędkości, 
+            \item wyznaczanie ekstremów funkcji,
+            \item optymalizacja kosztów,
+            \item modelowanie procesów fizycznych.
+        \end{itemize} 
+        
+        \begin{block}{Pochodna}
+            pozwala znaleźć maksimum i minimum funkcji.
+        \end{block}
+    \end{columns}
+\end{frame}
+
+\section{Wykres funkcji}
+
+\begin{frame}
+    \frametitle{Wykres funkcji $y=x^2$}
+
+    \begin{figure}[h]
+        \centering
+
+        \includesvg[
+            width=0.7\textwidth
+        ]{funkcja.svg}
+
+        \label{fig:fit}
+    \end{figure}
+\end{frame}
+
+\section{Całka}
+
+\begin{frame}
+    \frametitle{Całka}
+
+    \textbf{Całka}
+    \begin{itemize}
+        \item sumowanie nieskończenie małych elementów,
+        \item pole pod wykresem,
+        \item analiza globalna.
+    \end{itemize}
+
+    \begin{equation}
+        \int x\, \mathrm{d}x=\frac{x^2}{2}+C
+    \end{equation}
+\end{frame}
+
+\section{Całka oznaczona}
+
+\begin{frame}
+    \frametitle{Całka oznaczona}
+
+    \begin{block}{Całka oznaczona}
+        służy między innymi do obliczania pola pod wykresem.
+    \end{block}
+
+    $$
+        \int_0^2 x\,\mathrm{d}x=2
+    $$
+
+    \textbf{Przykłady zastosowań:}
+    \begin{enumerate}
+        \item pole powierzchni,
+        \item objetość bryły,
+        \item droga przebyta przez ciało.
+    \end{enumerate}
+\end{frame}
+
+\section{Podsumowanie}
+
+\begin{frame}
+    \frametitle{Podsumowanie}
+
+    \begin{exampleblock}{Poznaliśmy}
+        podstawowe pojęcia analizy matematycznej.
+    \end{exampleblock}
+
+    \textbf{Najważniejsze wnioski:}
+    \begin{itemize}
+        \item funkcje opisują zależności,
+        \item granice badają zachowanie funkcji,
+        \item pochodne opisują zmiany,
+        \item całki pozwalają obliczać pola i objętości.
+    \end{itemize}
+\end{frame}
+
+\end{document}
