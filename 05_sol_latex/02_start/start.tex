@@ -1,0 +1,775 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\ifLuaTeX
+  \usepackage{luacolor}
+  \usepackage[soul]{lua-ul}
+\else
+  \usepackage{soul}
+\fi
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{Markdown, Colab i GitHub}\label{markdown-colab-i-github}
+
+Na poączątek poznamy trzy narzędzia, które rozwiązują trzy różne
+problemy:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Narzędzie
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Do czego służy?
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Markdown} & do prostego zapisywania uporządkowanego tekstu,
+dokumentacji i raportów \\
+\textbf{Google Colab} & do łączenia tekstu, kodu, obliczeń i wyników w
+jednym notebooku \\
+\textbf{GitHub} & do przechowywania projektu, śledzenia zmian i
+współpracy \\
+\end{longtable}
+}
+
+Te trzy elementy bardzo dobrze ze sobą współpracują. Podstawą wszędzie
+jest przygotowanie opisu w kodzie Markdown. Do tego dochodzić będą
+obliczenia w Colabie, a następnie przechowanie źródła i wyniki w
+repozytorium GitHub.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Markdown}\label{markdown}
+
+\subsection{Co to jest Markdown?}\label{co-to-jest-markdown}
+
+\textbf{Markdown} to prosty język znaczników służący do formatowania
+zwykłego tekstu.
+
+Najczęściej zapisujemy go w plikach z rozszerzeniem:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{.md}
+\end{Highlighting}
+\end{Shaded}
+
+Przykłady:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{README.md}
+\NormalTok{raport.md}
+\NormalTok{notatki.md}
+\end{Highlighting}
+\end{Shaded}
+
+Plik Markdown jest zwykłym plikiem tekstowym. Można go otworzyć
+praktycznie w każdym edytorze. Specjalne znaki, takie jak \texttt{\#},
+\texttt{*}, \texttt{-} czy \texttt{\$}, informują program wyświetlający
+dokument, jak ma wyglądać tekst.
+
+\section{Dlaczego Markdown jest tak
+istotny?}\label{dlaczego-markdown-jest-tak-istotny}
+
+Za każdym razem rozmawiając z chatem AI tak naprawdę rozmawiamy z
+plikiem Markdown. AI potrafi interpretować składnię Markdown i generować
+raporty w tym formacie.
+
+Dlatego też jak skopiujesz output to ma on całą masę znaczników (np.
+\texttt{\#}, \texttt{*}, \texttt{-}, czy \texttt{\$}), które są
+potrzebne do poprawnego renderowania.
+
+Github (archiwum programistyczne) zawiera opisy również w Markdown.
+Podobnie Google Colab (środkowisko programistyczne pythona) potrafią
+renderować Markdown. Dzięki temu możemy przygotować raport, który będzie
+wyglądał dobrze zarówno w przeglądarce, jak i w notebooku.
+
+Warto od razu rozróżnić dwie rzeczy:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{źródło Markdown} --- tekst, który wpisujemy do pliku,
+\item
+  \textbf{wyrenderowany dokument} --- wygląd tego tekstu po
+  interpretacji składni Markdown.
+\end{itemize}
+
+Na GitHubie możemy przełączać się między widokiem źródła i
+wyrenderowanym dokumentem.
+
+Podobnie edytory kodu jak VS Code, PyCharm czy Jupyter Notebook potrafią
+renderować Markdown w osobnym oknie podglądu.
+
+\subsection{Zanim zaczniemy pisać w Markdown zobacz przykładowy plik
+Markdown}\label{zanim-zaczniemy-pisaux107-w-markdown-zobacz-przykux142adowy-plik-markdown}
+
+Raport na temat ciała na sprężynie:
+
+\begin{itemize}
+\tightlist
+\item
+  \href{examples/01_markdown/raport_cialo_na_sprezynie.md}{„Ciało na
+  sprężynie''}.
+\end{itemize}
+
+\subsection{Nagłówki}\label{nagux142uxf3wki}
+
+Nagłówki budują strukturę dokumentu. Im więcej znaków \texttt{\#}, tym
+niższy poziom nagłówka.
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{\# Tytuł dokumentu}
+
+\FunctionTok{\#\# Główna sekcja}
+
+\FunctionTok{\#\#\# Podsekcja}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+\begin{quote}
+\mbox{}%
+\section{Tytuł dokumentu}\label{tytuux142-dokumentu}
+
+\mbox{}%
+\subsection{Główna sekcja}\label{gux142uxf3wna-sekcja}
+
+\mbox{}%
+\subsubsection{Podsekcja}\label{podsekcja}
+\end{quote}
+
+W praktyce jeden dokument powinien mieć jeden główny nagłówek
+\texttt{\#}.
+
+Dalsze części dokumentu organizujemy za pomocą \texttt{\#\#},
+\texttt{\#\#\#} itd.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Pogrubienie, kursywa i
+przekreślenie}\label{pogrubienie-kursywa-i-przekreux15blenie}
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{**tekst pogrubiony**}
+
+\NormalTok{*tekst pochylony*}
+
+\NormalTok{\textasciitilde{}\textasciitilde{}tekst przekreślony\textasciitilde{}\textasciitilde{}}
+
+\NormalTok{***tekst pogrubiony i pochylony***}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+\textbf{tekst pogrubiony}
+
+\emph{tekst pochylony}
+
+\st{tekst przekreślony}
+
+\textbf{\emph{tekst pogrubiony i pochylony}}
+
+Wyróżnień warto używać oszczędnie. Jeśli wszystko jest pogrubione, nic
+nie jest naprawdę wyróżnione.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Akapit i nowa linia}\label{akapit-i-nowa-linia}
+
+Nowy akapit tworzymy przez pozostawienie pustej linii.
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{To jest pierwszy akapit.}
+
+\NormalTok{To jest drugi akapit.}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+To jest pierwszy akapit.
+
+To jest drugi akapit.
+
+To ważna zasada: w Markdown pojedyncze naciśnięcie Enter nie zawsze
+oznacza nowy akapit.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Listy punktowane}\label{listy-punktowane}
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\SpecialStringTok{{-} }\NormalTok{Markdown}
+\SpecialStringTok{{-} }\NormalTok{Colab}
+\SpecialStringTok{{-} }\NormalTok{GitHub}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+\begin{itemize}
+\tightlist
+\item
+  Markdown
+\item
+  Colab
+\item
+  GitHub
+\end{itemize}
+
+Listy można zagnieżdżać:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\SpecialStringTok{{-} }\NormalTok{GitHub}
+\SpecialStringTok{  {-} }\NormalTok{repozytorium}
+\SpecialStringTok{  {-} }\NormalTok{Issues}
+\SpecialStringTok{  {-} }\NormalTok{historia zmian}
+\SpecialStringTok{{-} }\NormalTok{Colab}
+\SpecialStringTok{  {-} }\NormalTok{tekst}
+\SpecialStringTok{  {-} }\NormalTok{kod}
+\SpecialStringTok{  {-} }\NormalTok{wyniki}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+\begin{itemize}
+\tightlist
+\item
+  GitHub
+
+  \begin{itemize}
+  \tightlist
+  \item
+    repozytorium
+  \item
+    Issues
+  \item
+    historia zmian
+  \end{itemize}
+\item
+  Colab
+
+  \begin{itemize}
+  \tightlist
+  \item
+    tekst
+  \item
+    kod
+  \item
+    wyniki
+  \end{itemize}
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Listy numerowane}\label{listy-numerowane}
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\SpecialStringTok{1. }\NormalTok{przygotuj dane,}
+\SpecialStringTok{2. }\NormalTok{wykonaj obliczenia,}
+\SpecialStringTok{3. }\NormalTok{zapisz wynik,}
+\SpecialStringTok{4. }\NormalTok{opisz wynik.}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  przygotuj dane,
+\item
+  wykonaj obliczenia,
+\item
+  zapisz wynik,
+\item
+  opisz wynik.
+\end{enumerate}
+
+Listy numerowane są szczególnie przydatne przy opisie procedury lub
+instrukcji.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Checklisty}\label{checklisty}
+
+GitHub obsługuje listy zadań.
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\SpecialStringTok{{-} }\VariableTok{[x]}\NormalTok{ utworzono notebook}
+\SpecialStringTok{{-} }\VariableTok{[x]}\NormalTok{ wykonano obliczenia}
+\SpecialStringTok{{-} }\VariableTok{[ ]}\NormalTok{ sprawdzono wynik}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+\begin{itemize}
+\tightlist
+\item[$\boxtimes$]
+  utworzono notebook
+\item[$\boxtimes$]
+  wykonano obliczenia
+\item[$\square$]
+  sprawdzono wynik
+\end{itemize}
+
+Checklisty bardzo dobrze nadają się do krótkich list kontrolnych w
+dokumentacji i GitHub Issues.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Linki}\label{linki}
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{[}\OtherTok{GitHub}\CommentTok{](https://github.com/)}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+\href{https://github.com/}{GitHub}
+
+Zamiast wklejać długi adres do strony, warto umieścić go pod czytelną
+nazwą.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Obrazy}\label{obrazy}
+
+Obraz osadzamy podobnie jak link, ale na początku dodajemy znak
+\texttt{!}.
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\AlertTok{![Wykres zależności y od x](wykres.png)}
+\end{Highlighting}
+\end{Shaded}
+
+Jeżeli plik \texttt{wykres.png} znajduje się w tym samym folderze co
+dokument Markdown, GitHub wyświetli obraz w miejscu tej instrukcji.
+
+Jeżeli plik znajduje się w podfolderze \texttt{files}, używamy ścieżki:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\AlertTok{![Wykres zależności y od x](files/wykres.png)}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+\pandocbounded{\includegraphics[keepaspectratio,alt={Wykres zależności y od x}]{wykres (1).png}}
+
+Tekst w nawiasach kwadratowych jest opisem obrazu. Warto go uzupełniać
+--- pomaga zrozumieć zawartość także wtedy, gdy obraz nie może zostać
+wyświetlony.
+
+W projektach przechowywanych w repozytorium zwykle wygodniej używać
+\textbf{ścieżek względnych} niż pełnych adresów internetowych.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Tabele}\label{tabele}
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\PreprocessorTok{|}\NormalTok{ Narzędzie }\PreprocessorTok{|}\NormalTok{ Typ pliku }\PreprocessorTok{|}\NormalTok{ Zastosowanie }\PreprocessorTok{|}
+\PreprocessorTok{| {-}{-}{-}} \PreprocessorTok{| {-}{-}{-}} \PreprocessorTok{| {-}{-}{-}} \PreprocessorTok{|}
+\PreprocessorTok{|}\NormalTok{ Markdown }\PreprocessorTok{|}\NormalTok{ .md }\PreprocessorTok{|}\NormalTok{ dokumentacja }\PreprocessorTok{|}
+\PreprocessorTok{|}\NormalTok{ Colab }\PreprocessorTok{|}\NormalTok{ .ipynb }\PreprocessorTok{|}\NormalTok{ obliczenia }\PreprocessorTok{|}
+\PreprocessorTok{|}\NormalTok{ GitHub }\PreprocessorTok{|}\NormalTok{ repozytorium }\PreprocessorTok{|}\NormalTok{ historia projektu }\PreprocessorTok{|}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+Narzędzie & Typ pliku & Zastosowanie \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Markdown & \texttt{.md} & dokumentacja \\
+Colab & \texttt{.ipynb} & obliczenia \\
+GitHub & repozytorium & historia projektu \\
+\end{longtable}
+}
+
+Tabele są dobre do krótkich zestawień. Jeśli w komórkach pojawiają się
+długie akapity tekstu, zwykle lepiej wrócić do zwykłych sekcji i list.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Kod w tekście}\label{kod-w-tekux15bcie}
+
+Nazwy plików, komendy i bardzo krótkie fragmenty kodu warto oznaczać
+pojedynczym backtickiem.
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{Uruchom plik }\InformationTok{\textasciigrave{}analiza.py\textasciigrave{}}\NormalTok{ i sprawdź wartość zmiennej }\InformationTok{\textasciigrave{}wynik\textasciigrave{}}\NormalTok{.}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+Uruchom plik \texttt{analiza.py} i sprawdź wartość zmiennej
+\texttt{wynik}.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Bloki kodu}\label{bloki-kodu}
+
+Większy fragment kodu umieszczamy w osobnym bloku.
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\InformationTok{\textasciigrave{}\textasciigrave{}\textasciigrave{}python}
+\NormalTok{x }\OperatorTok{=} \DecValTok{5}
+\NormalTok{y }\OperatorTok{=}\NormalTok{ x}\OperatorTok{**}\DecValTok{2}
+\BuiltInTok{print}\NormalTok{(y)}
+\InformationTok{\textasciigrave{}\textasciigrave{}\textasciigrave{}}
+\end{Highlighting}
+\end{Shaded}
+
+Podanie nazwy języka, np. \texttt{python}, \texttt{bash}, \texttt{html}
+czy \texttt{json}, pozwala GitHubowi kolorować składnię.
+
+W raporcie technicznym dobrze jest pokazać krótki fragment kodu, który
+jest istotny dla opisywanego wyniku. Nie trzeba kopiować do raportu
+całego programu.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Cytaty}\label{cytaty}
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\AttributeTok{\textgreater{} Wynik należy zawsze sprawdzić przed jego wykorzystaniem.}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+\begin{quote}
+Wynik należy zawsze sprawdzić przed jego wykorzystaniem.
+\end{quote}
+
+Cytaty można wykorzystać także do krótkiego wyróżnienia komentarza lub
+uwagi.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Matematyka}\label{matematyka}
+
+GitHub potrafi renderować wzory matematyczne.
+
+Krótki wzór umieszczamy wewnątrz pojedynczych znaków dolara.
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{Energia spoczynkowa dana jest wzorem $E=mc\^{}2$.}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+Energia spoczynkowa dana jest wzorem \(E=mc^2\).
+
+Dłuższy wzór umieszczamy w osobnym bloku.
+
+Źródło:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{$$}
+\NormalTok{\textbackslash{}sum\_\{k=1\}\^{}\{n\} k\^{}2 = \textbackslash{}frac\{n(n+1)(2n+1)\}\{6\}}
+\NormalTok{$$}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+\[
+\sum_{k=1}^{n} k^2 = \frac{n(n+1)(2n+1)}{6}
+\]
+
+Macierze zapisujemy wielowierszowo:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{$$}
+\NormalTok{A=}
+\NormalTok{\textbackslash{}begin\{pmatrix\}}
+\NormalTok{1 \& 2 }\SpecialCharTok{\textbackslash{}\textbackslash{}}
+\NormalTok{3 \& 4 }\SpecialCharTok{\textbackslash{}\textbackslash{}}
+\NormalTok{\textbackslash{}end\{pmatrix\}}
+\NormalTok{$$}
+\end{Highlighting}
+\end{Shaded}
+
+Efekt:
+
+\[
+A=
+\begin{pmatrix}
+1 & 2 \\
+3 & 4 \\
+\end{pmatrix}
+\]
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Zrzut ekranu i transkrypcja do
+Markdown}\label{zrzut-ekranu-i-transkrypcja-do-markdown}
+
+Czasem informacja istnieje tylko jako obraz: zrzut ekranu programu,
+zdjęcie tabeli, komunikat błędu albo fragment zeskanowanego dokumentu.
+AI może pomóc przepisać zawartość obrazu do tekstu. Taki proces nazywamy
+tutaj \textbf{transkrypcją}.
+
+Przykładowy workflow:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  zachowujemy oryginalny obraz,
+\item
+  prosimy AI o \textbf{przepisanie jego zawartości do kodu markdown}
+\item
+  zapisujemy wynik w pliku tekstowym lub Markdown,
+\item
+  porównujemy transkrypcję z obrazem,
+\item
+  poprawiamy ewentualne błędy.
+\end{enumerate}
+
+Największej ostrożności wymagają:
+
+\begin{itemize}
+\tightlist
+\item
+  liczby,
+\item
+  wzory,
+\item
+  nazwy plików,
+\item
+  adresy,
+\item
+  fragmenty kodu,
+\item
+  komunikaty błędów.
+\end{itemize}
+
+Transkrypcja wygenerowana przez AI jest \textbf{wersją roboczą}, dopóki
+człowiek jej nie sprawdzi.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Poprawne formatowanie matematyki w
+Markdown}\label{poprawne-formatowanie-matematyki-w-markdown}
+
+W materiałach tego kursu polecamy stosowanieprostego zestawu reguł
+formatowania matematyki przygotowanego specjalnie tak, aby pliki dobrze
+renderowały się na GitHubie:
+
+\begin{itemize}
+\tightlist
+\item
+  \url{hints.md}
+\end{itemize}
+
+Pracując z chatem AI i domagając się kodu markdowna, warto załaączać ten
+plik jako kontekst, aby AI od razu generowało poprawny kod w Markdown.
+
+Różne systemy: przeglądarkowe chaty AI, Edytor Visual Studio,, Colab i
+GitHub, mogą różnie renderować wzory matematyczne!
+
+Częstym błędem jest używanie w kodzie Markdown znaków
+\texttt{\textbackslash{}{[}{]}} i \texttt{\textbackslash{}{]}} zamiast
+\texttt{\$\ \$} do oznaczania wzorów matematycznych. Wtedy GitHub nie
+renderuje wzoru, a Colab renderuje go poprawnie.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Dobre materiały o
+Markdown}\label{dobre-materiaux142y-o-markdown}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax}{GitHub
+  Docs --- Basic writing and formatting syntax}
+\item
+  \href{https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions}{GitHub
+  Docs --- Writing mathematical expressions}
+\item
+  \href{https://www.markdownguide.org/basic-syntax/}{Markdown Guide ---
+  Basic Syntax}
+\item
+  \href{https://www.markdownguide.org/cheat-sheet/}{Markdown Guide ---
+  Cheat Sheet}
+\end{itemize}
+
+\end{document}
