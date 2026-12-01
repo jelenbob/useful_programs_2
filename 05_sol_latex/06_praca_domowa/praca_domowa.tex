@@ -1,0 +1,390 @@
+\documentclass[a4paper,12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\title{Praca domowa\\Lista 4 -- Indukcja Matematyczna}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section*{Zadanie 1}
+
+\textbf{Treść zadania}
+
+Udowodnić indukcyjnie, że liczba
+
+$$
+11^{n+2}+12^{2n+1}
+$$
+
+jest podzielna przez $133$ dla każdego $n\in\mathbb{N}$.
+
+\subsection*{Teoria}
+
+Zasada indukcji matematycznej:
+
+\begin{enumerate}
+\item Sprawdzamy prawdziwość dla $n=1$.
+\item Zakładamy prawdziwość dla pewnego $n=k$.
+\item Udowadniamy ją dla $n=k+1$.
+\end{enumerate}
+
+Ponieważ
+
+$$
+133=7\cdot 19,
+$$
+
+wystarczy wykazać podzielność wyrażenia przez $133$.
+
+\subsection*{Krok 1 -- baza indukcji}
+
+Dla $n=1$:
+
+$$
+11^{3}+12^{3}=1331+1728=3059.
+$$
+
+Ponieważ
+
+$$
+3059=133\cdot 23,
+$$
+
+teza jest prawdziwa.
+
+\subsection*{Krok 2 -- założenie indukcyjne}
+
+Zakładamy, że dla pewnego $k$:
+
+$$
+133\mid \left(11^{k+2}+12^{2k+1}\right).
+$$
+
+Istnieje więc liczba całkowita $m$ taka, że
+
+$$
+11^{k+2}+12^{2k+1}=133m.
+$$
+
+\subsection*{Krok 3 -- krok indukcyjny}
+
+Rozważmy
+
+$$
+11^{k+3}+12^{2k+3}.
+$$
+
+Przekształcamy:
+
+$$
+11^{k+3}+12^{2k+3}
+=
+11\cdot11^{k+2}
++
+144\cdot12^{2k+1}.
+$$
+
+Ponieważ
+
+$$
+144=11+133,
+$$
+
+otrzymujemy
+
+$$
+11\cdot11^{k+2}
++
+(11+133)12^{2k+1}.
+$$
+
+Zatem
+
+$$
+11\left(11^{k+2}+12^{2k+1}\right)
++
+133\cdot12^{2k+1}.
+$$
+
+Pierwszy składnik jest podzielny przez $133$ z założenia indukcyjnego, drugi również.
+
+Suma liczb podzielnych przez $133$ jest podzielna przez $133$.
+
+Teza została udowodniona.
+
+\hfill $\square$
+
+\newpage
+
+\section*{Zadanie 2}
+
+\textbf{Treść zadania}
+
+Dany jest ciąg
+
+$$
+a_1=3,\qquad a_2=5,
+$$
+
+$$
+a_{n+1}=3a_n-2a_{n-1}.
+$$
+
+Udowodnić, że
+
+$$
+a_n=1+2^n.
+$$
+
+\subsection*{Teoria}
+
+Dowody własności ciągów definiowanych rekurencyjnie często wykonuje się metodą indukcji matematycznej.
+
+\subsection*{Baza indukcji}
+
+Dla $n=1$:
+
+$$
+1+2^1=3=a_1.
+$$
+
+Dla $n=2$:
+
+$$
+1+2^2=5=a_2.
+$$
+
+Teza zachodzi.
+
+\subsection*{Założenie indukcyjne}
+
+Zakładamy, że
+
+$$
+a_n=1+2^n,
+$$
+
+oraz
+
+$$
+a_{n-1}=1+2^{n-1}.
+$$
+
+\subsection*{Krok indukcyjny}
+
+Korzystamy z rekurencji:
+
+$$
+a_{n+1}
+=
+3a_n-2a_{n-1}.
+$$
+
+Podstawiamy założenia:
+
+$$
+a_{n+1}
+=
+3(1+2^n)-2(1+2^{n-1}).
+$$
+
+$$
+a_{n+1}
+=
+3+3\cdot2^n-2-2^n.
+$$
+
+$$
+a_{n+1}
+=
+1+2\cdot2^n.
+$$
+
+$$
+a_{n+1}
+=
+1+2^{n+1}.
+$$
+
+Zatem wzór jest prawdziwy dla każdego $n$.
+
+\hfill $\square$
+
+\newpage
+
+\section*{Zadanie 3}
+
+\textbf{Treść zadania}
+
+Udowodnić, że
+
+$$
+\sum_{k=1}^{n}k^2
+=
+\frac{n(n+1)(2n+1)}{6}.
+$$
+
+\subsection*{Teoria}
+
+Symbol sumy:
+
+$$
+\sum_{k=1}^{n}a_k
+=
+a_1+a_2+\cdots+a_n.
+$$
+
+Dowód przeprowadzimy indukcyjnie.
+
+\subsection*{Baza indukcji}
+
+Dla $n=1$:
+
+$$
+1^2=1,
+$$
+
+oraz
+
+$$
+\frac{1\cdot2\cdot3}{6}=1.
+$$
+
+Zatem teza zachodzi.
+
+\subsection*{Założenie indukcyjne}
+
+Zakładamy, że
+
+$$
+\sum_{k=1}^{n}k^2
+=
+\frac{n(n+1)(2n+1)}{6}.
+$$
+
+\subsection*{Krok indukcyjny}
+
+Wówczas
+
+$$
+\sum_{k=1}^{n+1}k^2
+=
+\sum_{k=1}^{n}k^2+(n+1)^2.
+$$
+
+Po podstawieniu:
+
+$$
+=
+\frac{n(n+1)(2n+1)}{6}
++(n+1)^2.
+$$
+
+Wyłączamy $(n+1)$ przed nawias:
+
+$$
+=
+(n+1)\left(
+\frac{n(2n+1)}{6}
++(n+1)
+\right).
+$$
+
+$$
+=
+(n+1)\left(
+\frac{2n^2+7n+6}{6}
+\right).
+$$
+
+$$
+=
+(n+1)\frac{(2n+3)(n+2)}{6}.
+$$
+
+A więc
+
+$$
+\sum_{k=1}^{n+1}k^2
+=
+\frac{(n+1)(n+2)(2n+3)}{6}.
+$$
+
+Jest to dokładnie wzór dla $n+1$.
+
+\hfill $\square$
+
+\newpage
+
+\section*{Zadanie 4}
+
+\textbf{Treść zadania}
+
+Obliczyć
+
+$$
+\prod_{k=1}^{n}
+\left(
+1-\frac{1}{k+1}
+\right).
+$$
+
+\subsection*{Teoria}
+
+Symbol iloczynu:
+
+$$
+\prod_{k=1}^{n}a_k
+=
+a_1a_2\cdots a_n.
+$$
+
+\subsection*{Rozwiązanie}
+
+Przekształcamy czynnik:
+
+$$
+1-\frac1{k+1}
+=
+\frac{k}{k+1}.
+$$
+
+Otrzymujemy
+
+$$
+\prod_{k=1}^{n}\frac{k}{k+1}
+=
+\frac12\cdot
+\frac23\cdot
+\frac34\cdots
+\frac{n}{n+1}.
+$$
+
+Następuje skracanie kolejnych czynników:
+
+$$
+=
+\frac{1}{n+1}.
+$$
+
+$$
+\boxed{
+\prod_{k=1}^{n}
+\left(
+1-\frac1{k+1}
+\right)
+=
+\frac1{n+1}
+}
+$$
+
+\end{document}
